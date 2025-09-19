@@ -1,0 +1,32 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build output
+*.test
+*.out
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.coverprofile
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependency directories (vendor/ is optional in Go modules)
+vendor/
+
+# Go workspace file
+go.work
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
