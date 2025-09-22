@@ -1,29 +1,32 @@
 // 5. Control Flow
 // Control flow digunakan untuk mengatur alur eksekusi program.
 // Contoh control flow yang umum digunakan adalah if-else dan switch-case.
-package main
+package main // modul main golang. modul buat jalanin kode
 
-import "fmt"
+import "fmt" // import package fmt buat input output
 
-func main() {
-    var angka int
-    fmt.Print("Masukkan angka: ")
-    fmt.Scan(&angka)
+func main() { // fungsi utama, tempat program mulai dieksekusi
+
+    var angka int // deklarasi variabel angka bertipe int
+    fmt.Print("Masukkan angka: ") // print tanpa newline
+    fmt.Scan(&angka) // scan input dari user dan simpan di variabel angka
 
     // If else
-    if angka%2 == 0 {
+    // % Modulus
+    // == "hasilnya"
+    if angka%2 == 0 { // jika angka dibagi 2 itu habis atau = 0 berarti dia itu genap
         fmt.Println("Genap")
-    } else {
+    } else { // jika tidak habis dibagi 2 berarti dia itu ganjil
         fmt.Println("Ganjil")
     }
 
-    // Switch
+    // Switch Case
     switch angka {
-    case 1:
-        fmt.Println("Satu")
-    case 2:
-        fmt.Println("Dua")
-    default:
-        fmt.Println("Bukan satu atau dua")
+    case 1: // jika angka = 1 yang diinput
+        fmt.Println("Satu") // print Satu
+    case 2: // jika angka = 2 yang diinput
+        fmt.Println("Dua") // print Dua
+    default: // jika angka yang diinput bukan 1 atau 2
+        fmt.Println("Bukan satu atau dua") // print Bukan satu atau dua
     }
 }
